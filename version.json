@@ -1,0 +1,8 @@
+{
+  "latest_version": 2,
+  "version_name": "2.0.0",
+  "apk_url": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v2.0.0/NightSky-arm64-v8a.apk",
+  "apk_url_universal": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v2.0.0/NightSky-universal.apk",
+  "apk_url_armeabi_v7a": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v2.0.0/NightSky-armeabi-v7a.apk",
+  "release_notes": "Initial public release of NightSky Camera Studio with Astro Stacking & Star Trails, Private Vault, Automation Workflows, and GPS EXIF geotagging."
+}
