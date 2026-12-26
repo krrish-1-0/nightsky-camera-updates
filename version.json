@@ -1,8 +1,8 @@
 ﻿{
-    "latest_version":  7,
-    "version_name":  "5.0.1",
-    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v5.0.1/NightSky-arm64-v8a.apk",
-    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v5.0.1/NightSky-universal.apk",
-    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v5.0.1/NightSky-armeabi-v7a.apk",
-    "release_notes":  "v5.0.1: Fixed green camera viewfinder \u0026 green photo cast when applying presets or manual Kelvin white balance by calibrating Camera2 color matrix and Bayer gains against each lens sensor."
+    "latest_version":  8,
+    "version_name":  "5.1.0",
+    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v5.1.0/NightSky-arm64-v8a.apk",
+    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v5.1.0/NightSky-universal.apk",
+    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v5.1.0/NightSky-armeabi-v7a.apk",
+    "release_notes":  "v5.1.0: Added Normal everyday camera mode, 1-tap Flash (Auto/On/Torch), Timer (3s/10s), Grid/Ratio, quick 1x/2x/5x zoom stops, double-tap selfie flip, instant shutter blink, and much faster Camera2 capture."
 }
