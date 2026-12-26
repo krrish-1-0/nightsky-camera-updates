@@ -1,8 +1,8 @@
-{
-    "latest_version":  10,
-    "version_name":  "7.0.0",
-    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v7.0.0/NightSky-arm64-v8a.apk",
-    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v7.0.0/NightSky-universal.apk",
-    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v7.0.0/NightSky-armeabi-v7a.apk",
-    "release_notes":  "v7.0.0: 100x smooth digital zoom slider + 0.5x/1x/2x/5x/10x quick stops, horizontally scrollable Live Filter strip (Retro, Daylight, Foggy, Cinematic, Film, Monochrome, Portrait), Macro focus, hardware-gated HDR, haptic feedback & optional shutter sound, interactive Collage Maker (6 layouts, tap-to-swap, borders, aspect ratios, high-res export), and Photo Editor creative tools (Background Blur, Frames, Stickers, Resize)."
+﻿{
+    "latest_version":  11,
+    "version_name":  "7.1.0",
+    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v7.1.0/NightSky-arm64-v8a.apk",
+    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v7.1.0/NightSky-universal.apk",
+    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v7.1.0/NightSky-armeabi-v7a.apk",
+    "release_notes":  "v7.1.0: Microphone source selector (Camcorder, Default, External Mic, Unprocessed) + live MIC audio level meter during video recording, hardware-gated steady-zoom OIS/EIS stabilization, Gallery Albums filter strip, and Photo Editor freehand finger drawing + radial background color replacement."
 }
