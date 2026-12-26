@@ -1,8 +1,8 @@
 {
-  "latest_version": 4,
-  "version_name": "3.0.0",
-  "apk_url": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v3.0.0/NightSky-arm64-v8a.apk",
-  "apk_url_universal": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v3.0.0/NightSky-universal.apk",
-  "apk_url_armeabi_v7a": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v3.0.0/NightSky-armeabi-v7a.apk",
-  "release_notes": "NightSky Camera Studio v3.0.0 Pro Redesign: 4-destination navigation (Capture, Library, Edit, Studio), new dedicated Edit workspace hub, Optical Instrument design system with semantic tokens and red-vision suppression, clean 3-mode Photo/Video/Astro selector with contextual sub-modes, Astro guided checklist strip (level, infinity focus, exposure, NPF vs hardware limit), redesigned task-oriented Studio hub with Field Reference Guide, and unit-tested modular capture helpers."
+  "latest_version": 5,
+  "version_name": "4.0.0",
+  "apk_url": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v4.0.0/NightSky-arm64-v8a.apk",
+  "apk_url_universal": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v4.0.0/NightSky-universal.apk",
+  "apk_url_armeabi_v7a": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v4.0.0/NightSky-armeabi-v7a.apk",
+  "release_notes": "NightSky Camera Studio v4.0.0 (Optical Instrument Edition): bespoke luxury adaptive launcher icon (sapphire lens, 6-blade aperture iris, warm brass optical ring, Polaris star + Material You monochrome), Halide-style vertical EV swipe gesture with optical ruler and haptics, precision corner-bracketed tap-to-focus reticle, machined spring-physics shutter button with mechanical haptics, frameless minimalist mode bar, and decluttered progressive-disclosure PRO dock."
 }
