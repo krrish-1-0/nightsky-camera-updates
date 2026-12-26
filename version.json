@@ -1,8 +1,8 @@
 {
-  "latest_version": 3,
-  "version_name": "2.0.1",
-  "apk_url": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v2.0.1/NightSky-arm64-v8a.apk",
-  "apk_url_universal": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v2.0.1/NightSky-universal.apk",
-  "apk_url_armeabi_v7a": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v2.0.1/NightSky-armeabi-v7a.apk",
-  "release_notes": "NightSky Camera Studio v2.0.1 adds automatic update checks from GitHub Releases, plus focus-peaking accuracy fix. Install this version once manually; future updates can be installed directly from the app popup."
+  "latest_version": 4,
+  "version_name": "3.0.0",
+  "apk_url": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v3.0.0/NightSky-arm64-v8a.apk",
+  "apk_url_universal": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v3.0.0/NightSky-universal.apk",
+  "apk_url_armeabi_v7a": "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v3.0.0/NightSky-armeabi-v7a.apk",
+  "release_notes": "NightSky Camera Studio v3.0.0 Pro Redesign: 4-destination navigation (Capture, Library, Edit, Studio), new dedicated Edit workspace hub, Optical Instrument design system with semantic tokens and red-vision suppression, clean 3-mode Photo/Video/Astro selector with contextual sub-modes, Astro guided checklist strip (level, infinity focus, exposure, NPF vs hardware limit), redesigned task-oriented Studio hub with Field Reference Guide, and unit-tested modular capture helpers."
 }
