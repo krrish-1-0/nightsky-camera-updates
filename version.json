@@ -1,8 +1,8 @@
-﻿{
-    "latest_version":  13,
-    "version_name":  "7.3.0",
-    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v7.3.0/NightSky-arm64-v8a.apk",
-    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v7.3.0/NightSky-universal.apk",
-    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v7.3.0/NightSky-armeabi-v7a.apk",
-    "release_notes":  "v7.3.0: Fast Auto-HD capture fix — instant 60fps preview (HDR moved to still-capture only), hardware HIGH_QUALITY noise reduction \u0026 edge sharpening at 95% JPEG, fast (\u003c250ms) Auto-HD clarity \u0026 live-filter baking, and an 8-second safety timeout so the shutter can never hang."
+{
+    "latest_version":  14,
+    "version_name":  "7.4.0",
+    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v7.4.0/NightSky-arm64-v8a.apk",
+    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v7.4.0/NightSky-universal.apk",
+    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v7.4.0/NightSky-armeabi-v7a.apk",
+    "release_notes":  "v7.4.0: Stock-Quality Pixel Engine - OEM Camera2 Extensions (Auto/HDR/Night), Android 13+ STILL_CAPTURE stream use case, full HIGH_QUALITY ISP flags at 98% JPEG, zero double-compression on normal/HDR photos, 1-tap MAX MP \u0026 Process Zero (ZERO/STOCK+) HUD pills, and fixed RAW DNG orientation."
 }
