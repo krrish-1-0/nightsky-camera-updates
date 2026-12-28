@@ -1,8 +1,8 @@
 {
-    "latest_version":  17,
-    "version_name":  "8.1.0",
-    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v8.1.0/NightSky-arm64-v8a.apk",
-    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v8.1.0/NightSky-universal.apk",
-    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v8.1.0/NightSky-armeabi-v7a.apk",
-    "release_notes":  "Obsidian Cam v8.1.0: Fixed stretched Camera2 preview by negotiating exact SurfaceHolder preview sizes (4:3 Photo/Astro, 16:9 Video) with setFixedSize() and locking SurfaceView to exact sensor-oriented aspect ratios; aligned tap-to-focus \u0026 framing overlays 1:1 with the sensor frame; prevented pinch-to-zoom from triggering EV drag; renamed app to Obsidian Cam with a new Obsidian \u0026 Prismatic Cyan Optical Lens adaptive icon."
+    "latest_version":  18,
+    "version_name":  "8.2.0",
+    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v8.2.0/NightSky-arm64-v8a.apk",
+    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v8.2.0/NightSky-universal.apk",
+    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v8.2.0/NightSky-armeabi-v7a.apk",
+    "release_notes":  "Obsidian Cam v8.2.0 (Full Audit \u0026 Hardening): Added ON_PAUSE/ON_RESUME Camera2 lifecycle management to prevent background lock/blank preview crashes; fixed HDR scene mode overriding manual ISO/shutter exposure; guarded HAL ISP quality flags against device capabilities; fixed Media3 Transformer main-looper threading crash; hardened OTA update downloads (MODERN_TLS, trusted GitHub hosts, 250MB cap, response cleanup), Keystore alias path traversal protection, and AI endpoint SSRF/size limits; fixed dark edge-to-edge system bar contrast; updated AstroStackingEngine for API 31+ BitmapRegionDecoder; added AuditSecurityTest unit suite."
 }
