@@ -1,9 +1,12 @@
 {
-    "latest_version":  21,
-    "version_name":  "9.0.2",
-    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.2/NightSky-universal.apk",
-    "apk_url_arm64":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.2/NightSky-arm64-v8a.apk",
-    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.2/NightSky-armeabi-v7a.apk",
-    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.2/NightSky-universal.apk",
-    "release_notes":  "Restored 1-tap Studio / JSON Presets \u0026 Themes button right in the camera top bar. Added automatic background download \u0026 forceful in-app auto-installer (reuses cached APK, auto-launches installer after permission). Signed locally for seamless future OTA updates."
+    "latest_version":  22,
+    "version_name":  "9.1.0",
+    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.1.0/ObsidianCam-v9.1.0-universal.apk",
+    "apk_url_arm64":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.1.0/ObsidianCam-v9.1.0-arm64-v8a.apk",
+    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.1.0/ObsidianCam-v9.1.0-armeabi-v7a.apk",
+    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.1.0/ObsidianCam-v9.1.0-universal.apk",
+    "sha256_arm64":  "4960143db35c035b34eee7f8bba75db64a4ebb9529f896d48b72febf85cba68a",
+    "sha256_armeabi_v7a":  "e7bcabb417a8ae72e3a754fa2f5962b961f0a48128310e57f8e3ab825ab6195d",
+    "sha256_universal":  "a0d9c8edec47cf0f25df00835225d388d3bb3cae4c8bed57b668e5d24523d230",
+    "release_notes":  "New zero-cache resume-safe SHA-256 auto-updater + 10 clean, research-backed situation presets (Daylight, Sunset, Portrait, Action, Night Street, Stars, Moon, Cinema 24fps, Smooth 60fps, Moody Film Edit)."
 }
