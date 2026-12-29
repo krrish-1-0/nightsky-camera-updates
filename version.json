@@ -1,8 +1,8 @@
 {
-    "latest_version":  18,
-    "version_name":  "8.2.0",
-    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v8.2.0/NightSky-arm64-v8a.apk",
-    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v8.2.0/NightSky-universal.apk",
-    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v8.2.0/NightSky-armeabi-v7a.apk",
-    "release_notes":  "Obsidian Cam v8.2.0 (Full Audit \u0026 Hardening): Added ON_PAUSE/ON_RESUME Camera2 lifecycle management to prevent background lock/blank preview crashes; fixed HDR scene mode overriding manual ISO/shutter exposure; guarded HAL ISP quality flags against device capabilities; fixed Media3 Transformer main-looper threading crash; hardened OTA update downloads (MODERN_TLS, trusted GitHub hosts, 250MB cap, response cleanup), Keystore alias path traversal protection, and AI endpoint SSRF/size limits; fixed dark edge-to-edge system bar contrast; updated AstroStackingEngine for API 31+ BitmapRegionDecoder; added AuditSecurityTest unit suite."
+    "latest_version":  19,
+    "version_name":  "9.0.0",
+    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.0/NightSky-arm64-v8a.apk",
+    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.0/NightSky-universal.apk",
+    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.0/NightSky-armeabi-v7a.apk",
+    "release_notes":  "Obsidian Cam v9.0.0 (Stock Camera Quality + Reference UI/UX Rebuild): Added stock-grade Camera2 AF/AE precapture convergence state machine (zero shutter lag when converged, 600ms timeout-guarded lock when scanning or using flash, clean AF unlock); fixed sensor-rotated, front-mirrored, zoom-aware tap-to-focus \u0026 spot AE metering; added dynamic OrientationEventListener for accurate JPEG \u0026 RAW DNG EXIF orientation; rebuilt UI/UX to match the Obsidian Cam reference palette (#0A0A08 Obsidian, #1E1F22 Graphite, #6A6D73 Titanium, #00E5FF Cyan, #FF9100 Amber), top flash/status/settings bar, floating live RGB histogram, Cyan crosshair focus reticle, Amber Pro Video shutter \u0026 mode accent, and 4-tab floating dark-glass navigation capsule; resolved all Material3/Compose deprecation warnings."
 }
