@@ -1,8 +1,9 @@
 {
-    "latest_version":  20,
-    "version_name":  "9.0.1",
-    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.1/NightSky-arm64-v8a.apk",
-    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.1/NightSky-universal.apk",
-    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.1/NightSky-armeabi-v7a.apk",
-    "release_notes":  "Obsidian Cam v9.0.1: Updated app launcher icon to Camera 03 (matte-black leatherette camera body with red optical lens ring) across adaptive icon \u0026 all mipmap densities, plus all v9.0.0 Camera2 AF/AE precapture, rotated zoom-aware metering, dynamic EXIF orientation, and Obsidian Cam reference UI updates."
+    "latest_version":  21,
+    "version_name":  "9.0.2",
+    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.2/NightSky-universal.apk",
+    "apk_url_arm64":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.2/NightSky-arm64-v8a.apk",
+    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.2/NightSky-armeabi-v7a.apk",
+    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.2/NightSky-universal.apk",
+    "release_notes":  "Restored 1-tap Studio / JSON Presets \u0026 Themes button right in the camera top bar. Added automatic background download \u0026 forceful in-app auto-installer (reuses cached APK, auto-launches installer after permission). Signed locally for seamless future OTA updates."
 }
