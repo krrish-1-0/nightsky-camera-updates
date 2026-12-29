@@ -1,8 +1,8 @@
 {
-    "latest_version":  19,
-    "version_name":  "9.0.0",
-    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.0/NightSky-arm64-v8a.apk",
-    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.0/NightSky-universal.apk",
-    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.0/NightSky-armeabi-v7a.apk",
-    "release_notes":  "Obsidian Cam v9.0.0 (Stock Camera Quality + Reference UI/UX Rebuild): Added stock-grade Camera2 AF/AE precapture convergence state machine (zero shutter lag when converged, 600ms timeout-guarded lock when scanning or using flash, clean AF unlock); fixed sensor-rotated, front-mirrored, zoom-aware tap-to-focus \u0026 spot AE metering; added dynamic OrientationEventListener for accurate JPEG \u0026 RAW DNG EXIF orientation; rebuilt UI/UX to match the Obsidian Cam reference palette (#0A0A08 Obsidian, #1E1F22 Graphite, #6A6D73 Titanium, #00E5FF Cyan, #FF9100 Amber), top flash/status/settings bar, floating live RGB histogram, Cyan crosshair focus reticle, Amber Pro Video shutter \u0026 mode accent, and 4-tab floating dark-glass navigation capsule; resolved all Material3/Compose deprecation warnings."
+    "latest_version":  20,
+    "version_name":  "9.0.1",
+    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.1/NightSky-arm64-v8a.apk",
+    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.1/NightSky-universal.apk",
+    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.0.1/NightSky-armeabi-v7a.apk",
+    "release_notes":  "Obsidian Cam v9.0.1: Updated app launcher icon to Camera 03 (matte-black leatherette camera body with red optical lens ring) across adaptive icon \u0026 all mipmap densities, plus all v9.0.0 Camera2 AF/AE precapture, rotated zoom-aware metering, dynamic EXIF orientation, and Obsidian Cam reference UI updates."
 }
