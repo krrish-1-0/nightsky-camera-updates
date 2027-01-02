@@ -5,8 +5,8 @@
     "apk_url_arm64":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.3.0/ObsidianCam-v9.3.0-arm64-v8a.apk",
     "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.3.0/ObsidianCam-v9.3.0-armeabi-v7a.apk",
     "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.3.0/ObsidianCam-v9.3.0-universal.apk",
-    "sha256_arm64":  "98166bc16834582fdc23540f001dfea70134bdf632e7416f8559f89806e88425",
-    "sha256_armeabi_v7a":  "1a5c6e2993ac2e586868741e9315f9a0476bee6ae0d78d2852c0a53334f5a984",
-    "sha256_universal":  "189d5b1e880c13af925c4a75af057a7e23e8fd00b48aa0755fa8b2f12130b003",
-    "release_notes":  "Obsidian Cam v9.3.0: Hardened AI assistant SSRF private-LAN blocklist (RFC-1918) and offline/timeout-aware error handling."
+    "sha256_arm64":  "5bd38dba2e0b85484a71f261c2770074a6508842f988e5b555b91f624eae67c5",
+    "sha256_armeabi_v7a":  "6b2bc4bf5e653b9f95cb3f2e084dd62b266bb0f8948822557e92767e97965963",
+    "sha256_universal":  "680f5c2bb06fc4f2379d7061ce86cc156e13f2747218745d282bc10db6335839",
+    "release_notes":  "Obsidian Cam v9.3.0: Hardened AI assistant SSRF private-LAN blocklist (RFC-1918), offline/timeout-aware error handling, and consistent signing certificate."
 }
