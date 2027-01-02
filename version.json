@@ -1,12 +1,12 @@
 {
-    "latest_version":  22,
-    "version_name":  "9.1.0",
-    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.1.0/ObsidianCam-v9.1.0-universal.apk",
-    "apk_url_arm64":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.1.0/ObsidianCam-v9.1.0-arm64-v8a.apk",
-    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.1.0/ObsidianCam-v9.1.0-armeabi-v7a.apk",
-    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.1.0/ObsidianCam-v9.1.0-universal.apk",
-    "sha256_arm64":  "4960143db35c035b34eee7f8bba75db64a4ebb9529f896d48b72febf85cba68a",
-    "sha256_armeabi_v7a":  "e7bcabb417a8ae72e3a754fa2f5962b961f0a48128310e57f8e3ab825ab6195d",
-    "sha256_universal":  "a0d9c8edec47cf0f25df00835225d388d3bb3cae4c8bed57b668e5d24523d230",
-    "release_notes":  "New zero-cache resume-safe SHA-256 auto-updater + 10 clean, research-backed situation presets (Daylight, Sunset, Portrait, Action, Night Street, Stars, Moon, Cinema 24fps, Smooth 60fps, Moody Film Edit)."
+    "latest_version":  23,
+    "version_name":  "9.2.0",
+    "apk_url":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.2.0/ObsidianCam-v9.2.0-universal.apk",
+    "apk_url_arm64":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.2.0/ObsidianCam-v9.2.0-arm64-v8a.apk",
+    "apk_url_armeabi_v7a":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.2.0/ObsidianCam-v9.2.0-armeabi-v7a.apk",
+    "apk_url_universal":  "https://github.com/krrish-1-0/nightsky-camera-updates/releases/download/v9.2.0/ObsidianCam-v9.2.0-universal.apk",
+    "sha256_arm64":  "82b491a48f1c416c21653b47dbdaea31116f1877a23a48eaec4ae1f8e3e3b536",
+    "sha256_armeabi_v7a":  "870e7ba98935db619258de7ddf9d0d5ece7f8a0168900c1deed0d60b6ec79f02",
+    "sha256_universal":  "7e30bdc0083394fe6c17222765a19c19eefb12bf569c7db4247860fb1e9f61f1",
+    "release_notes":  "Obsidian Cam v9.2.0: Dynamic Light/Dark/Red-Vision edge-to-edge system bars, full theme \u0026 Red-Vision fidelity on StudioHub and floating bottom navigation pill, status-bar inset \u0026 bottom-nav clearance fixes, 48dp+ touch targets across Camera top bar and Pro controls, TalkBack tab/heading semantics, and rotation-safe collage selection."
 }
